@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# TypeScript
+*.js
+*.jsx
+*.ts
+*.tsx
+*.map
+
+# Vite specific
+.vite-ssr-output.json
+
+# IDE/OS files
+.vscode/
+.idea/
+*.log
+.DS_Store
