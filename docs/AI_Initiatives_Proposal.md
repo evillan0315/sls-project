@@ -1,4 +1,3 @@
-```markdown
 # Project Proposal: Enhancing Member Experience and Platform Safety with AI
 
 This document outlines the strategic initiatives leveraging Artificial Intelligence and administrative tool development to enhance member experience, streamline customer support, and bolster platform safety within the SLS Instant Messaging ecosystem.

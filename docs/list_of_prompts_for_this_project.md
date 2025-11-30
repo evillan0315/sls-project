@@ -1,5 +1,3 @@
-Below is a curated set of **high-quality example prompts** tailored for your LLM system configuration (TypeScript/React/Vite/Tailwind) **AND** directly aligned with the strategic initiatives described in the SLS Instant Messaging AI roadmap.
-
 These examples are designed to be dropped into your prompt library for **Ollama**, **OpenAI**, and **Google Gemini** code-generation workloads.
 
 They follow your system’s preferred conventions:
@@ -144,13 +142,3 @@ They follow your system’s preferred conventions:
 
 ---
 
----
-
-If you want, I can also generate:
-
-* **A full catalog of 50+ prompts**
-* **Separate prompt lists for OpenAI, Ollama, and Gemini**
-* **Pre-bundled prompt packs grouped by phase (Phase 1/2/3)**
-* **A prompt injection-safe version for production containers**
-
-Just tell me what you want next.
