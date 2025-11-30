@@ -1,4 +1,3 @@
-```markdown
 # SLS Projects Repository
 
 This repository contains the source code for the SLS Ecosystem tools, focused on AI integration across Member Experience (MXC), Customer Service (CSA), and Safety Monitoring (SM).
