@@ -1,0 +1,222 @@
+[
+  {
+    "id": "MXC-001",
+    "prompt": "Create a React CDN + Tailwind-based tool to polish member instant messages with grammar, spelling, and tone correction. Provide a single HTML file that runs directly in the browser.",
+    "tags": ["AI", "Text Polishing", "NLP"],
+    "technologyStacks": ["React CDN", "Tailwind CDN", "Babel CDN"],
+    "category": "MXC",
+    "expected_output_type": "Standalone HTML file",
+    "difficulty_level": "Intermediate",
+    "phase": "Phase 1",
+    "llm_usage_context": "Code generation for member experience enhancement"
+  },
+  {
+    "id": "MXC-002",
+    "prompt": "Build a React + Tailwind interface to analyze Kik profile text against platform guidelines, offering optimization suggestions. Deliver one complete HTML file using CDN imports.",
+    "tags": ["AI", "Profile Analysis", "NLP"],
+    "technologyStacks": ["React CDN", "Tailwind CDN", "Babel CDN"],
+    "category": "MXC",
+    "expected_output_type": "Standalone HTML file",
+    "difficulty_level": "Intermediate",
+    "phase": "Phase 1",
+    "llm_usage_context": "Profile content optimization"
+  },
+  {
+    "id": "MXC-003",
+    "prompt": "Generate a React component for suggestive profile text generation using AI. It should produce multiple profile options based on user inputs, styled with Tailwind, using CDN scripts.",
+    "tags": ["AI", "Profile Generation", "NLP"],
+    "technologyStacks": ["React CDN", "Tailwind CDN", "Babel CDN"],
+    "category": "MXC",
+    "expected_output_type": "Standalone HTML file",
+    "difficulty_level": "Advanced",
+    "phase": "Phase 2",
+    "llm_usage_context": "Profile creation suggestions"
+  },
+  {
+    "id": "MXC-004",
+    "prompt": "Create a React interface for a Hot Date Polish tool that optimizes short invitation messages for clarity and response rates. Provide a standalone HTML file using React and Tailwind CDNs.",
+    "tags": ["AI", "Message Optimization", "NLP"],
+    "technologyStacks": ["React CDN", "Tailwind CDN", "Babel CDN"],
+    "category": "MXC",
+    "expected_output_type": "Standalone HTML file",
+    "difficulty_level": "Intermediate",
+    "phase": "Phase 1",
+    "llm_usage_context": "Enhancing member message effectiveness"
+  },
+  {
+    "id": "MXC-005",
+    "prompt": "Build a React + Tailwind tool for profile picture analysis: detect faces, crop, and center automatically. Deliver the full HTML file ready to run in the browser using CDN scripts.",
+    "tags": ["AI", "Image Processing", "Computer Vision"],
+    "technologyStacks": ["React CDN", "Tailwind CDN", "Babel CDN", "OpenCV.js CDN"],
+    "category": "MXC",
+    "expected_output_type": "Standalone HTML file",
+    "difficulty_level": "Advanced",
+    "phase": "Phase 2",
+    "llm_usage_context": "Profile picture enhancement"
+  },
+  {
+    "id": "MXC-006",
+    "prompt": "Create a React + Tailwind AI Search interface that retrieves relevant member profile information from a vector database based on natural language queries. Provide one complete HTML file with CDN scripts.",
+    "tags": ["AI", "Search", "RAG", "Vector DB"],
+    "technologyStacks": ["React CDN", "Tailwind CDN", "Babel CDN"],
+    "category": "MXC",
+    "expected_output_type": "Standalone HTML file",
+    "difficulty_level": "Advanced",
+    "phase": "Phase 2",
+    "llm_usage_context": "AI-powered profile search interface"
+  },
+  {
+    "id": "MXC-007",
+    "prompt": "Create a React dashboard displaying a user's polished messages history with filters and Tailwind styling. Use CDN scripts only, provide full HTML file.",
+    "tags": ["AI", "Text History", "UI", "NLP"],
+    "technologyStacks": ["React CDN", "Tailwind CDN", "Babel CDN"],
+    "category": "MXC",
+    "expected_output_type": "Standalone HTML file",
+    "difficulty_level": "Intermediate",
+    "phase": "Phase 1",
+    "llm_usage_context": "Message history visualization"
+  },
+  {
+    "id": "MXC-008",
+    "prompt": "Build a React + Tailwind interface that previews suggested profile texts in multiple styles (casual, professional, flirty). Deliver one complete HTML file using CDNs.",
+    "tags": ["AI", "Profile Generation", "NLP", "UX"],
+    "technologyStacks": ["React CDN", "Tailwind CDN", "Babel CDN"],
+    "category": "MXC",
+    "expected_output_type": "Standalone HTML file",
+    "difficulty_level": "Intermediate",
+    "phase": "Phase 2",
+    "llm_usage_context": "Profile text preview"
+  },
+  {
+    "id": "MXC-009",
+    "prompt": "Develop a React component to compare multiple profile text suggestions side by side using Tailwind grid layout. Provide a standalone HTML file with CDN imports.",
+    "tags": ["AI", "Profile Comparison", "UI"],
+    "technologyStacks": ["React CDN", "Tailwind CDN", "Babel CDN"],
+    "category": "MXC",
+    "expected_output_type": "Standalone HTML file",
+    "difficulty_level": "Intermediate",
+    "phase": "Phase 2",
+    "llm_usage_context": "Profile text comparison"
+  },
+  {
+    "id": "MXC-010",
+    "prompt": "Create a React + Tailwind tool that previews Hot Date Polish optimized messages with success rate predictions. Include all necessary CDN imports for instant browser usage.",
+    "tags": ["AI", "Message Optimization", "UX", "NLP"],
+    "technologyStacks": ["React CDN", "Tailwind CDN", "Babel CDN"],
+    "category": "MXC",
+    "expected_output_type": "Standalone HTML file",
+    "difficulty_level": "Intermediate",
+    "phase": "Phase 1",
+    "llm_usage_context": "Optimized message preview"
+  },
+  {
+    "id": "MXC-011",
+    "prompt": "Develop a React gallery to preview user profile images, highlight detected faces, and allow cropping, styled with Tailwind. Output one complete HTML file using CDN scripts.",
+    "tags": ["AI", "Image Analysis", "UI", "Computer Vision"],
+    "technologyStacks": ["React CDN", "Tailwind CDN", "Babel CDN", "OpenCV.js CDN"],
+    "category": "MXC",
+    "expected_output_type": "Standalone HTML file",
+    "difficulty_level": "Advanced",
+    "phase": "Phase 2",
+    "llm_usage_context": "Profile image visualization"
+  },
+  {
+    "id": "MXC-012",
+    "prompt": "Build a React + Tailwind interface for AI-powered profile picture optimization suggestions (brightness, cropping, centering). Provide full HTML file via CDN.",
+    "tags": ["AI", "Image Enhancement", "UI"],
+    "technologyStacks": ["React CDN", "Tailwind CDN", "Babel CDN", "OpenCV.js CDN"],
+    "category": "MXC",
+    "expected_output_type": "Standalone HTML file",
+    "difficulty_level": "Advanced",
+    "phase": "Phase 2",
+    "llm_usage_context": "Image quality improvement"
+  },
+  {
+    "id": "MXC-013",
+    "prompt": "Create a React component that allows searching member profiles with AI contextual search. Styled with Tailwind, provide a single HTML file using CDN scripts.",
+    "tags": ["AI", "Search", "RAG", "Vector DB"],
+    "technologyStacks": ["React CDN", "Tailwind CDN", "Babel CDN"],
+    "category": "MXC",
+    "expected_output_type": "Standalone HTML file",
+    "difficulty_level": "Advanced",
+    "phase": "Phase 2",
+    "llm_usage_context": "Profile search with AI context"
+  },
+  {
+    "id": "MXC-014",
+    "prompt": "Build a React UI to display AI search results with Tailwind-styled cards and sorting/filtering options. Deliver full HTML file ready to open in browser using CDN.",
+    "tags": ["AI", "Search Results", "UI"],
+    "technologyStacks": ["React CDN", "Tailwind CDN", "Babel CDN"],
+    "category": "MXC",
+    "expected_output_type": "Standalone HTML file",
+    "difficulty_level": "Intermediate",
+    "phase": "Phase 2",
+    "llm_usage_context": "AI search results display"
+  },
+  {
+    "id": "MXC-015",
+    "prompt": "Develop a React component for batch instant message polishing with live preview of corrected text. Use Tailwind for styling and provide a standalone HTML file.",
+    "tags": ["AI", "Batch Processing", "NLP", "UI"],
+    "technologyStacks": ["React CDN", "Tailwind CDN", "Babel CDN"],
+    "category": "MXC",
+    "expected_output_type": "Standalone HTML file",
+    "difficulty_level": "Advanced",
+    "phase": "Phase 1",
+    "llm_usage_context": "Batch message polishing"
+  },
+  {
+    "id": "MXC-016",
+    "prompt": "Create a React + Tailwind interface for live tone switching in messages (casual, professional, flirty). Provide a full browser-ready HTML file using CDN scripts.",
+    "tags": ["AI", "Text Polishing", "Tone Adjustment", "NLP"],
+    "technologyStacks": ["React CDN", "Tailwind CDN", "Babel CDN"],
+    "category": "MXC",
+    "expected_output_type": "Standalone HTML file",
+    "difficulty_level": "Intermediate",
+    "phase": "Phase 1",
+    "llm_usage_context": "Live tone adjustment in messages"
+  },
+  {
+    "id": "MXC-017",
+    "prompt": "Build a React component that previews AI-suggested profile bios with copy-to-clipboard functionality, styled with Tailwind. Full HTML file using CDN scripts.",
+    "tags": ["AI", "Profile Generation", "UX"],
+    "technologyStacks": ["React CDN", "Tailwind CDN", "Babel CDN"],
+    "category": "MXC",
+    "expected_output_type": "Standalone HTML file",
+    "difficulty_level": "Intermediate",
+    "phase": "Phase 2",
+    "llm_usage_context": "Profile bio preview"
+  },
+  {
+    "id": "MXC-018",
+    "prompt": "Create a React + Tailwind component that generates profile text variations based on user mood or style inputs. Standalone HTML file using CDN only.",
+    "tags": ["AI", "Profile Generation", "NLP"],
+    "technologyStacks": ["React CDN", "Tailwind CDN", "Babel CDN"],
+    "category": "MXC",
+    "expected_output_type": "Standalone HTML file",
+    "difficulty_level": "Advanced",
+    "phase": "Phase 2",
+    "llm_usage_context": "Profile variation generation"
+  },
+  {
+    "id": "MXC-019",
+    "prompt": "Develop a React + Tailwind instant message editor with suggested corrections and real-time preview. Provide full HTML file ready for browser execution.",
+    "tags": ["AI", "Text Polishing", "Live Preview", "NLP"],
+    "technologyStacks": ["React CDN", "Tailwind CDN", "Babel CDN"],
+    "category": "MXC",
+    "expected_output_type": "Standalone HTML file",
+    "difficulty_level": "Intermediate",
+    "phase": "Phase 1",
+    "llm_usage_context": "Live message editor"
+  },
+  {
+    "id": "MXC-020",
+    "prompt": "Build a React component to batch-generate profile texts for multiple users with Tailwind-styled table view. Deliver one complete HTML file with CDN scripts.",
+    "tags": ["AI", "Profile Generation", "Batch Processing", "UI"],
+    "technologyStacks": ["React CDN", "Tailwind CDN", "Babel CDN"],
+    "category": "MXC",
+    "expected_output_type": "Standalone HTML file",
+    "difficulty_level": "Advanced",
+    "phase": "Phase 2",
+    "llm_usage_context": "Batch profile text generation"
+  }
+]

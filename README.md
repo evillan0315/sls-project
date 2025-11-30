@@ -1,6 +1,6 @@
-# sls-instant-messaging
+# SLS Project
 
-This repository contains the source code for the SLS Instant Messaging application, built using modern web technologies (likely TypeScript, React/Vue/Svelte via Vite).
+This repository contains the source code for the SLS Projects, built using modern web technologies (likely TypeScript, React/Vue/Svelte via Vite).
 
 ## Setup
 
